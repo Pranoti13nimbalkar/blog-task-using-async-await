@@ -74,7 +74,7 @@ const onAddBlog=async(eve)=>{
     
       templating(res)
     }catch(err){
-      cl(err)
+      snackbar(err)
     }finally{
       loader.classList.add('d-none')
     }
